@@ -1,0 +1,1 @@
+Denk na over je eigen git strategie: hoe ga je je commit messages opstellen? Ga je gebruik maken van branches en zo ja, op welke manier? Ga je gebruik maken van issues of de project-tools binnen GitHub? Doe zelf onderzoek naar de verschillende mogelijkheden en maak een nieuwe pagina aan op je wiki, waarin je je gekozen Git strategie beschrijft.
